@@ -9,11 +9,12 @@ third_party {
     type: HOMEPAGE
     value: "https://github.com/pyserial/pyserial"
   }
-  url {
-    type: GIT
-    value: "https://github.com/pyserial/pyserial"
+  identifier {
+    type: "Git"
+    value: "https://github.com/pyserial/pyserial.git"
+    version: "0e7634747568547b8a7f9fd0c48ed74f16af4b23"
+    closest_version: "v3.5"
   }
-  version: "v3.5"
   last_upgrade_date { year: 2022 month: 4 day: 12 }
   license_type: NOTICE
 }
